@@ -1,22 +1,32 @@
 # Python
 __pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
 *.pyc
-*.pyo
-*.pyd
-*.sqlite3
 
 # Virtual environment
-.venv/
-env/
 venv/
+.env
 
-# Local AI models
+# OS / Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Data / cache
+.digikey_cache/
+data/
+
+# Logs
+*.log
+
+# Model files (Git LFS will handle large ones)
 models/*.gguf
 models/*.bin
-
-# OS files
-.DS_Store
-
-# Logs / temp
-*.log
-*.tmp
+models/
+*.gguf
